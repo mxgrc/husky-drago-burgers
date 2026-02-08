@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-drago-dark text-white antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-drago-gold text-drago-dark font-bold py-3 px-8 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105;
+  }
+  
+  .btn-add {
+    @apply bg-green-600 text-white w-10 h-10 rounded-md font-bold text-xl shadow-lg active:scale-95 transition-transform;
+  }
+  
+  .btn-remove {
+    @apply bg-drago-red text-white w-10 h-10 rounded-md font-bold text-xl shadow-lg active:scale-95 transition-transform;
+  }
+  
+  .quantity-display {
+    @apply bg-gray-700 text-white w-10 h-10 rounded-md font-bold text-xl flex items-center justify-center;
+  }
+}
