@@ -138,7 +138,7 @@ export default function Home() {
     message += `💰 *TOTAL: $${getTotal().toLocaleString('es-CL')}*\n\n`;
     message += `📍 Retiro en: Balmaceda 1669, Talagante`;
     
-    const phoneNumber = '56993020683'; // REEMPLAZAR CON EL NÚMERO REAL
+    const phoneNumber = '56939021206'; // REEMPLAZAR CON EL NÚMERO REAL
     const encodedMessage = encodeURIComponent(message);
     const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
     
